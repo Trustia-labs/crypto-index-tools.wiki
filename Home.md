@@ -27,6 +27,7 @@ Crypto-Index-Tools is a Python-based application that helps users create custom 
 3. Choose the number of top cryptocurrencies you want to include in your index and the desired weighting distribution
 4. The script will generate a table showing the selected cryptocurrencies and their corresponding weights in the index
 
+
 ## Features
 
 - Filter cryptocurrencies based on multiple tags
